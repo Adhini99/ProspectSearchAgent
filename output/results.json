@@ -1,0 +1,432 @@
+[
+  {
+    "company_name": "IBM",
+    "domain": "http://www.ibm.com",
+    "industry": "information technology & services",
+    "revenue": 75000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Tsuyoshi (Ide-san) Ide",
+        "title": "Head of Data Science, IBM Semiconductors, IBM Research \u00b7 I am passionate about modeling real-world business problems using advanced machine learning methods ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/goodidea"
+      },
+      {
+        "name": "Mark Freeman",
+        "title": "Executive data scientist with PhD-level education and over 20 years experience in advanced analytics and machine learning.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/markfreeman1966"
+      },
+      {
+        "name": "Samantha Anthony",
+        "title": "I'm Sam, a Data Scientist and Computer Scientist, specializing in Machine Learning. I am interested in the application of ML/AI to a variety of different ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/samantha-anthony22"
+      },
+      {
+        "name": "Trilok Nath",
+        "title": "Data Scientist and Gen AI Engineer with expertise in Data Extraction, Data Processing, ML, DL, LLMs, Generative AI, Autogen, and OpenAI models.",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/trilok-nath-171072183"
+      },
+      {
+        "name": "Ritika Gunnar",
+        "title": "Languages. Spanish. Professional working proficiency. Hindi. Professional working proficiency. English. Native or bilingual proficiency.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/ritika-gunnar"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Generative AI",
+    "domain": null,
+    "industry": "information technology & services",
+    "revenue": 150000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Dr. Alan F. Castillo, DM/IST",
+        "title": "Accomplished AI and Data Science expert in predictive analytics, blending 10 years of Amazon Cloud expertise with 20 years of experience in data-oriented ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/generative-ai-data-scientist"
+      },
+      {
+        "name": "Nithish S",
+        "title": "I specialize in developing sophisticated AI systems using state-of-the-art language models and machine learning techniques, building custom conversational AI ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/nithish-s-046b31231?trk=public_profile_browsemap"
+      },
+      {
+        "name": "Nisha Iyer",
+        "title": "Nisha possesses expertise in data analytics, business intelligence, stakeholder management, and AI development, with strong technical proficiency in SQL, Python ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/iyer-nisha"
+      },
+      {
+        "name": "Dr. Clair Sullivan",
+        "title": "Data science leader, creator of generative AI tools, and keynote speaker | I help companies create innovative, data-driven solutions that generate ROI ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/dr-clair-sullivan"
+      },
+      {
+        "name": "Josh Crockett",
+        "title": "AI Engineer passionate about harnessing the power of artificial intelligence to solve complex business challenges and drive innovation.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/josh-crockett"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Microsoft",
+    "domain": "http://www.microsoft.com",
+    "industry": "information technology & services",
+    "revenue": 25000000,
+    "employee_count": 500,
+    "contacts": [
+      {
+        "name": "Mike Warren",
+        "title": "Data & AI Executive with 25+ years leading enterprise-scale analytics platforms and 80+ production ML/AI solutions. Expert in Azure ecosystems, ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/mikewarrends"
+      },
+      {
+        "name": "Bonnie Ao",
+        "title": "I am a Data Scientist at Microsoft, focusing on AI infusion and LLM applications. I completed my Master of Science in Machine Learning and Data Science from ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/bonnie-ao-5360b518b"
+      },
+      {
+        "name": "Henry Liu",
+        "title": "Senior Director - Azure Data, AI, and Analytics Business Planning at Microsoft \u00b7 I am an executive with 20 years of experience partnering with senior ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/henry-liu-8b59294"
+      },
+      {
+        "name": "Bidisha P.",
+        "title": "Led AI, Data Science, and Analytics for Microsoft's $100B+ Customer & Partner Solutions business. Drove cloud adoption and digital selling by building large- ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/paulbidisha"
+      },
+      {
+        "name": "Zimin (Selena) Zhong",
+        "title": "Leads the strategic direction and execution of cutting-edge AI solutions. Consistently addresses the dynamic challenges of payment fraud leveraging AI.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/zimin-selena-zhong-0b14298a"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "OpenAI",
+    "domain": "http://www.openai.com",
+    "industry": "research",
+    "revenue": 75000000,
+    "employee_count": 200,
+    "contacts": [
+      {
+        "name": "Robert Donnelly",
+        "title": "12 hour online course focused on applications of causal inference. Techniques covered in the class include matching, propensity scores, synthetic controls, ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/robert-donnelly-causal"
+      },
+      {
+        "name": "Eddie C.",
+        "title": "data engineer, was an analytics engineer / product data scientist prior. I love building\u2026 \u00b7 Experience: OpenAI \u00b7 Education: University of Washington ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/eddieyangchen"
+      },
+      {
+        "name": "Carl S.",
+        "title": "Experience: OpenAI \u00b7 Education: Stanford University \u00b7 Location: San Francisco Bay Area \u00b7 500+ connections on LinkedIn. View Carl S.'s profile on LinkedIn, ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/carlshan"
+      },
+      {
+        "name": "Abe Sprague",
+        "title": "Data Science @ OpenAI ... Providing actionable analytic insights as well as building out core processes and tools at a FinTech start-up. Analytics",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/abe-sprague-1a64ab2b"
+      },
+      {
+        "name": "Evelyn Chen",
+        "title": "Data Science and Analytics leader with over a decade of experience transforming complex data into actionable strategies for industry ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/evelyn-chen-openai"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Google",
+    "domain": "http://www.google.com",
+    "industry": "information technology & services",
+    "revenue": 75000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Cassie Kozyrkov",
+        "title": "In almost 10 years at Google, Cassie personally trained over 20,000 Googlers in data-driven decision-making and AI and has helped over 500 projects implement ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/kozyrkov"
+      },
+      {
+        "name": "Rosie M.",
+        "title": "Data Science Leader with 10+ years of experience in data science and machine learning; Leveraging 1st & 3rd party data to understand customer behavior.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/rosiemm"
+      },
+      {
+        "name": "Alok Pattani",
+        "title": "Data-driven innovator and thought leader with a passion for sports analytics and generative AI. Proven track record in building cutting-edge solutions.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/alok-pattani"
+      },
+      {
+        "name": "Rob Lisy",
+        "title": "I work in data science and analytics at Google Cloud Learning, and have more than 15 years of experience in data science, analytics, and business intelligence.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/rob-lisy-a4a9008"
+      },
+      {
+        "name": "Aqib Ali",
+        "title": "Data Science Professional with a demonstrated record in Analytics and Machine Learning. Learner | Technical Speaker | Content Writer | Life coach",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/aqibalishaik"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Oracle",
+    "domain": "http://www.oracle.com",
+    "industry": "information technology & services",
+    "revenue": 75000000,
+    "employee_count": 500,
+    "contacts": [
+      {
+        "name": "Linda Su",
+        "title": "I have extensive experience in large-scale data processing and analysis as well as deploying and optimizing AI solutions in cloud computing environments.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/linda-su-8371b1119"
+      },
+      {
+        "name": "Rajiv Kumar",
+        "title": "Harness data science and business analytic insights to inform business decisions, strategy, execution, and more effective organizational leadership.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/rajiv-kumar-datascientist"
+      },
+      {
+        "name": "Suman Pal",
+        "title": "As a seasoned Data Science and AI leader with over a decade of experience in healthcare technology, I specialize in machine learning, Generative AI, NLP, and ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/sumanjumaths"
+      },
+      {
+        "name": "Samar Lotia",
+        "title": "Leading engineering and operations for Oracle's rapidly growing Analytics cloud products. Managing a global team across 4 geographies (US, UK, India and Mexico) ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/samarlotia"
+      },
+      {
+        "name": "Abhilipsa Jena",
+        "title": "Cloud Analytics @Oracle | Data Science | AI/ML \u00b7 I'm a tech enthusiast with an unhealthy obsession with cloud technologies\u2014seriously, if I could live in the ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/abhilipsajena"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Meta",
+    "domain": "http://www.meta.com",
+    "industry": "information technology & services",
+    "revenue": 150000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Michael Salem",
+        "title": "As a data scientist and leader at Meta, I have driven company-level outcomes with actionable analysis and strategic direction in the areas of ads, engagement, ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/michael-salem-a637a823"
+      },
+      {
+        "name": "Arun Shankri",
+        "title": "Major fields of study: Data-Centric Computation & Analysis Analysis & Design of Algorithms \u00b7 Major fields of study: Advanced Applied Mathematics Graph Theory in ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/arun-shankri"
+      },
+      {
+        "name": "Amy Peirce",
+        "title": "Leveraging a comprehensive range of analytical capabilities, from descriptive statistics to AI/ML, I specialize in identifying and driving growth. I have a ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/apeirce"
+      },
+      {
+        "name": "Elissa Li",
+        "title": "I am a data scientist at Meta Superintelligence Labs (formerly Meta AI), where I work primarily on Llama and related research in the LLM post-training evals ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/elissayli"
+      },
+      {
+        "name": "Danielle Kingsley Baker",
+        "title": "I thrive on using data to empower businesses, driving strategic growth and innovation\u2026 \u00b7 Experience: Meta \u00b7 Education: University of Vermont \u00b7 Location: San ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/daniellekingsleybaker"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Cognizant",
+    "domain": "http://www.cognizant.com",
+    "industry": "information technology & services",
+    "revenue": 25000000,
+    "employee_count": 500,
+    "contacts": [
+      {
+        "name": "Daniel Young",
+        "title": "I am a data scientist at Cognizant AI Labs working on Project Resilience - a collaboration with the United Nations to use decision-making AI for sustainable ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/daniel-young-day"
+      },
+      {
+        "name": "Saurabh Milind Pattarkine",
+        "title": "Artificial Intelligence & Analytics | Master of Information & Data Science \u00b7 I am a hands-on ML/AI Engineer, Product Manager and Technical Program Manager ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/saurabh-pattarkine"
+      },
+      {
+        "name": "Jishnu Chatterji",
+        "title": "Nearly 2 decades of experience in working across geographies and verticals data management & strategy, business intelligence and analytics solutions for ...",
+        "email": null,
+        "linkedin": "https://uk.linkedin.com/in/jishnu-chatterji-a01a251b"
+      },
+      {
+        "name": "Dr. Shivam Srivastava",
+        "title": "Strategic AI leader with 20 years of experience in Data Analytics, AI/ML and Generative AI transformation \u2022 Deep expertise in Life Sciences: Sales ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/dr-shivam-srivastava-6095807"
+      },
+      {
+        "name": "Naveen Sharma",
+        "title": "I'm a global enterprise leader at the intersection of AI, digital platforms, and\u2026 \u00b7 Experience: Cognizant \u00b7 Location: Marlboro \u00b7 500+ connections on ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/4naveen"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Salesforce",
+    "domain": "http://www.salesforce.com",
+    "industry": "information technology & services",
+    "revenue": 150000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Bhawna Sahni",
+        "title": "Managing Salesforce Analytics used by company's sales team for critical decision making and driving sales. \u2022 Work on Machine Learning algorithm and make ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/bhawnasahni"
+      },
+      {
+        "name": "Soumya Devarakonda",
+        "title": "I'm a Data Analyst with 7+ years of experience in strategy analysis, planning, and delivering insights across GTM, Sales, and Customer Success.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/soudevar"
+      },
+      {
+        "name": "Yanqi Luo",
+        "title": "I am a Senior Machine Learning Scientist at Salesforce, dedicated to advancing the company's AI ecosystem and leveraging AI capabilities to create trustworthy ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/yanqi-luo"
+      },
+      {
+        "name": "Ashna Wadhwa",
+        "title": "I currently work as a Data Scientist at Salesforce under the Security Org in the Detection and Response team on large scale data intensive compute for ...",
+        "email": null,
+        "linkedin": "https://ca.linkedin.com/in/ashna-wadhwa-55b201178"
+      },
+      {
+        "name": "Gabrielle Morin",
+        "title": "Her work involves identifying relevant AI-related technologies that can advance business practices and refine processes ethically and sustainably whilst ...",
+        "email": null,
+        "linkedin": "https://ca.linkedin.com/in/gabriellemorin1"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  },
+  {
+    "company_name": "Cisco",
+    "domain": "http://www.cisco.com",
+    "industry": "information technology & services",
+    "revenue": 25000000,
+    "employee_count": 1000,
+    "contacts": [
+      {
+        "name": "Puneet Gupta",
+        "title": "I am leading Cisco's charge to build a world leading forecasting analytics practice using transparent and causal AI approaches along with state-of-the-art ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/theabsolutereturn"
+      },
+      {
+        "name": "Geoffrey Thompson",
+        "title": "Data Science and AI at Cisco. PhD Statistician. \u00b7 Data scientist at Cisco applying statistics, machine learning, and AI to add value to our products.",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/geoffreyzthompson"
+      },
+      {
+        "name": "Shivprasad Achari",
+        "title": "Led the development of data management tools with integrated AI/ML capabilities, improving data quality, governance, and actionable insights for large-scale ...",
+        "email": null,
+        "linkedin": "https://in.linkedin.com/in/shivprasad-achari-a82222124"
+      },
+      {
+        "name": "Advaith Rao",
+        "title": "Conducted N-gram analysis on hyperlink text to identify patterns and develop heuristics for phishing detection. Developed word correlation-based algorithms ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/advaithrao"
+      },
+      {
+        "name": "Siddharth Manu",
+        "title": "AI/ML Network SWE Lead at Cisco | Data Science Student at UC Berkeley \u00b7 Software engineer passionate about solving real world problems. Pursuing the MIDS at ...",
+        "email": null,
+        "linkedin": "https://www.linkedin.com/in/sidmanu"
+      }
+    ],
+    "source": [
+      "Apollo",
+      "SerpAPI"
+    ]
+  }
+]
